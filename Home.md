@@ -35,7 +35,7 @@
 > Here’s a quick look at the project interface:  
 
 ![Homepage Screenshot](assets/preview-home.png)  
-*(Replace with actual screenshot or demo GIF)*  
+*(-------------------------------------------)*  
 
 ---
 
